@@ -1,0 +1,42 @@
+[
+    {
+        "order_id":101,
+        "customer":"Arun",
+        "product":"Laptop",
+        "quantity":2,
+        "price":45000,
+        "total_amount":90000
+    },
+    {
+        "order_id":102,
+        "customer":"Priya",
+        "product":"Mouse",
+        "quantity":3,
+        "price":500,
+        "total_amount":1500
+    },
+    {
+        "order_id":103,
+        "customer":"Rahul",
+        "product":"Keyboard",
+        "quantity":1,
+        "price":1500,
+        "total_amount":1500
+    },
+    {
+        "order_id":104,
+        "customer":"Divya",
+        "product":"Monitor",
+        "quantity":2,
+        "price":12000,
+        "total_amount":24000
+    },
+    {
+        "order_id":105,
+        "customer":"Karthik",
+        "product":"USB Cable",
+        "quantity":5,
+        "price":200,
+        "total_amount":1000
+    }
+]

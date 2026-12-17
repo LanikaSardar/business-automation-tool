@@ -1,0 +1,17 @@
+
+========== SALES BUSINESS REPORT ==========
+
+Total Orders: 5
+Total Revenue: Rs. 118,000.00
+Average Order Value: Rs. 23,600.00
+Top Selling Product: Laptop
+
+Product-wise Revenue:
+product
+Laptop       90000
+Monitor      24000
+Keyboard      1500
+Mouse         1500
+USB Cable     1000
+
+===========================================

@@ -1,0 +1,9 @@
+order_id,customer,product,quantity,price
+101,Arun,Laptop,2,45000
+102,Priya,Mouse,3,500
+103,Rahul,Keyboard,1,1500
+104,Divya,Monitor,2,12000
+105,Karthik,USB Cable,5,200
+106,TestUser,Pen,0,50
+107,,Notebook,2,100
+101,Arun,Laptop,2,45000

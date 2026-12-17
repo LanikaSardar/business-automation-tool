@@ -1,0 +1,23 @@
+[
+    {
+        "order_id":301,
+        "customer":"Arun",
+        "product":"Laptop",
+        "quantity":2,
+        "price":45000
+    },
+    {
+        "order_id":302,
+        "customer":"Priya",
+        "product":"Mouse",
+        "quantity":3,
+        "price":500
+    },
+    {
+        "order_id":303,
+        "customer":"Rahul",
+        "product":"Keyboard",
+        "quantity":1,
+        "price":1500
+    }
+]
